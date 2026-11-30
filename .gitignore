@@ -1,0 +1,9 @@
+build/
+generated/
+received/
+server
+client
+samples/big.bin
+samples/empty.txt
+samples/hello world.txt
+*.o

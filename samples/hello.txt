@@ -1,0 +1,2 @@
+Hello from Practical Work 2: RPC File Transfer (C++ / gRPC + Protocol Buffers)!
+This text file is used to verify end-to-end streaming upload and SHA-256 integrity checking.
