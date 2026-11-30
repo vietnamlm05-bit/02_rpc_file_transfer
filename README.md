@@ -1,7 +1,5 @@
 # Practical Work 2: RPC File Transfer (C++ / gRPC)
 
-**Repository:** https://github.com/vietnamlm05-bit/02_rpc_file_transfer
-
 Upgrade of Practical Work 1 (TCP socket file transfer) to a Remote Procedure Call (RPC) file transfer system written in **C++17** using **Protocol Buffers (proto3)** as the IDL and **gRPC** (`protoc` + `grpc_cpp_plugin`) as the RPC compiler.
 
 ## Project Structure
